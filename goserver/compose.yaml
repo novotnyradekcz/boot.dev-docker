@@ -1,5 +1,7 @@
 services:
   server:
     build: .
+    environment:
+      PORT: "8992"
     ports:
-      - "8991:8991"
+      - "8992:8992"
